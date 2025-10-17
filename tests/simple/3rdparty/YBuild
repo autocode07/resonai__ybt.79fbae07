@@ -1,0 +1,17 @@
+PythonPackage(
+    'flask',
+    package='flask',
+    pip='pip'
+)
+
+ExtDockerImage(
+    'python3',
+    image='python',
+    tag='3.5',
+    distro={
+        'id': 'Debian',
+        'release': '8.2',
+        'codename': 'jessie',
+        'description': 'Debian GNU/Linux 8.2 (jessie)',
+    }
+)

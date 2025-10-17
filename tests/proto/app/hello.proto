@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+package tests;
+
+message Hello {
+    string message = 1;
+}

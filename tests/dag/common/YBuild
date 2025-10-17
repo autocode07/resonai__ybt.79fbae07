@@ -1,0 +1,8 @@
+DepTester('logging')
+
+DepTester(
+    'base',
+    deps=[
+        '.:logging'
+    ]
+)

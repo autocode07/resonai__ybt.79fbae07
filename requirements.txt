@@ -1,0 +1,17 @@
+argcomplete>=1.1
+colorama>=0.3
+ConfigArgParse>=0.10
+GitPython>=1.0
+munch>=2.1
+networkx>=2.0
+ostrichlib>=0.1
+requests>=2.18.0
+
+# For pre-Python-3.5 compatability
+scandir>=1.2
+
+# For testing
+pytest>=2.9
+pytest-cov>=2.2
+pytest-pep8>=1.0
+tox>=2.3

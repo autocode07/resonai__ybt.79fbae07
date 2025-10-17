@@ -1,0 +1,19 @@
+
+DepTester('users')
+
+DepTester(
+    'yapi',
+    deps=[
+        '//common:base',
+        '//:flask',
+    ]
+)
+
+DepTester(
+    'yapi-gunicorn',
+    deps=[
+        '.:yapi',
+        '//common:base',
+        '//:gunicorn',
+    ]
+)

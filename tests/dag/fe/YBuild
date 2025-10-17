@@ -1,0 +1,9 @@
+
+DepTester(
+    'fe',
+    deps=[
+        '//yapi/server:users',
+        '../common:base',
+        '//:flask',
+    ]
+)

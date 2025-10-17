@@ -1,0 +1,29 @@
+CppLib('defaults', sources=[], in_buildenv='//:builder')
+
+CppLib('override-compiler', sources=[], in_buildenv='//:builder',
+       compiler='foobar')
+
+CppLib('override-flags', sources=[], in_buildenv='//:builder',
+       compile_flags=['-foo', 'bar'])
+
+CppLib('override-flags-empty', sources=[], in_buildenv='//:builder',
+       compile_flags=[])
+
+CppLib('post-extend-flags', sources=[], in_buildenv='//:builder',
+       compile_flags=['$*', '-foo', 'bar'])
+
+CppLib('pre-extend-flags', sources=[], in_buildenv='//:builder',
+       compile_flags=['-foo', 'bar', '$*'])
+
+AptPackage(
+    'foo',
+    package='foo',
+    build_params={
+        'extra_link_flags': ['-lfoo'],
+        'extra_compile_flags': [
+            '-DFOO=BAR',
+        ]
+    }
+)
+
+CppLib('dep-extend-flags', sources=[], in_buildenv='//:builder', deps=':foo')
