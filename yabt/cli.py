@@ -170,10 +170,6 @@ def get_user_settings_module(project_root: str):
     """
     if project_root:
         project_settings_file = os.path.join(project_root, YSETTINGS_FILE)
-        if os.path.isfile(project_settings_file):
-            settings_loader = SourceFileLoader(
-                'settings', project_settings_file)
-            return settings_loader.load_module()
 
 
 def call_user_func(settings_module, func_name, *args, **kwargs):
